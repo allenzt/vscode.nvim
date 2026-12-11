@@ -13,9 +13,9 @@ theme.set_highlights = function(opts)
     hl(0, 'CursorColumn', { fg = 'NONE', bg = is_dark and c.d_black_30 or c.l_gray_120 })
     hl(0, 'Directory', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = editor_background })
     hl(0, 'DiffAdd', { fg = 'NONE', bg = is_dark and c.d_green_20 or c.l_green_70 })
-    hl(0, 'DiffChange', { fg = 'NONE', bg = is_dark and c.d_red_10 or c.l_red_70 })
+    hl(0, 'DiffChange', { fg = 'NONE', bg = is_dark and c.d_blue_10 or c.l_red_70 })
     hl(0, 'DiffDelete', { fg = 'NONE', bg = is_dark and c.d_red_20 or c.l_red_60 })
-    hl(0, 'DiffText', { fg = 'NONE', bg = is_dark and c.d_red_20 or c.l_red_60 })
+    hl(0, 'DiffText', { fg = 'NONE', bg = is_dark and c.d_blue_40 or c.l_red_60 })
     hl(0, 'EndOfBuffer', { fg = editor_background, bg = 'NONE' })
     hl(0, 'ErrorMsg', { fg = is_dark and c.d_red_40 or c.l_red_50, bg = editor_background })
     hl(0, 'VertSplit', { fg = is_dark and c.d_gray_50 or c.l_gray_110, bg = editor_background })
@@ -23,9 +23,13 @@ theme.set_highlights = function(opts)
     hl(0, 'Folded', { fg = 'NONE', bg = is_dark and c.d_blue_10 or c.l_blue_150 })
     hl(0, 'FoldColumn', { fg = is_dark and c.d_gray_70 or c.l_green_50, bg = editor_background })
     hl(0, 'SignColumn', { fg = 'NONE', bg = editor_background })
-    hl(0, 'IncSearch', { fg = 'NONE', bg = is_dark and c.d_gray_80 or c.l_gray_70 })
-    hl(0, 'LineNr', { fg = is_dark and c.d_gray_70 or c.l_green_50, bg = editor_background })
-    hl(0, 'CursorLineNr', { fg = is_dark and c.d_gray_160 or c.l_black_10, bg = editor_background })
+    hl(0, 'IncSearch', {
+        fg = is_dark and c.d_black_10 or 'NONE',
+        bg = is_dark and c.d_orange_20 or c.l_gray_70,
+        bold = is_dark,
+    })
+    hl(0, 'LineNr', { fg = is_dark and '#858585' or c.l_green_50, bg = editor_background })
+    hl(0, 'CursorLineNr', { fg = is_dark and c.d_white_10 or c.l_black_10, bg = editor_background, bold = is_dark })
     hl(0, 'MatchParen', { fg = 'NONE', bg = is_dark and c.d_gray_60 or c.l_blue_130 })
     hl(0, 'ModeMsg', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = is_dark and c.d_black_40 or c.l_gray_80 })
     hl(0, 'MoreMsg', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = is_dark and c.d_black_40 or c.l_gray_80 })
@@ -40,6 +44,14 @@ theme.set_highlights = function(opts)
     hl(0, 'PmenuThumb', { fg = 'NONE', bg = is_dark and c.d_gray_160 or c.l_black_10 })
     hl(0, 'Question', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = editor_background })
     hl(0, 'Search', { fg = 'NONE', bg = is_dark and c.d_brown_10 or c.l_orange_30 })
+    hl(0, 'CurSearch', { link = 'IncSearch' })
+    hl(0, 'FlashMatch', { link = 'Search' })
+    hl(0, 'FlashCurrent', { link = 'CurSearch' })
+    hl(0, 'FlashLabel', {
+        fg = is_dark and c.d_black_10 or c.l_black_10,
+        bg = is_dark and c.d_blue_100 or c.l_blue_110,
+        bold = true,
+    })
     hl(0, 'SpecialKey', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = 'NONE' })
     hl(0, 'StatusLine', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = is_dark and c.d_gray_20 or c.l_gray_120 })
     hl(0, 'StatusLineNC', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = opts.transparent and editor_background or (is_dark and c.d_black_40 or c.l_gray_80) })
@@ -92,6 +104,15 @@ theme.set_highlights = function(opts)
     hl(0, 'SpellLocal', { fg = 'NONE', undercurl = true, sp = is_dark and c.d_blue_60 or c.l_blue_30 })
     hl(0, 'Whitespace', { fg = is_dark and c.d_gray_70 or c.l_gray_90 })
     hl(0, 'NormalFloat', { bg = is_dark and c.d_black_20 or c.l_white_20 })
+    hl(0, 'FloatBorder', {
+        fg = is_dark and c.d_gray_90 or c.l_gray_60,
+        bg = is_dark and c.d_black_20 or c.l_white_20,
+    })
+    hl(0, 'FloatTitle', {
+        fg = is_dark and c.d_blue_60 or c.l_blue_30,
+        bg = is_dark and c.d_black_20 or c.l_white_20,
+        bold = true,
+    })
     hl(0, 'WinBar', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = editor_background, bold = true })
     hl(0, 'WinBarNc', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = editor_background })
     hl(0, 'QuickFixLine', { bold = true })
@@ -161,6 +182,10 @@ theme.set_highlights = function(opts)
     hl(0, '@markup.heading.5.markdown', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = "NONE", bold = true })
     hl(0, '@markup.heading.6.markdown', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = "NONE", bold = true })
     hl(0, '@markup.raw', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = 'NONE' })
+    hl(0, '@markup.raw.block', {
+        fg = is_dark and c.d_gray_170 or c.l_gray_10,
+        bg = is_dark and c.d_black_40 or 'NONE',
+    })
     hl(0, '@markup.raw.markdown', { fg = is_dark and c.d_orange_10 or c.l_red_40, bg = 'NONE' })
     hl(0, '@markup.raw.markdown_inline', { fg = is_dark and c.d_orange_10 or c.l_red_40, bg = 'NONE' })
     hl(0, '@markup.link.label', { fg = is_dark and c.d_blue_110 or c.l_blue_20, bg = 'NONE', underline = opts.underline_links })
@@ -187,8 +212,16 @@ theme.set_highlights = function(opts)
     hl(0, '@lsp.type.member', { link = '@function' })
     hl(0, '@lsp.type.keyword', { link = '@keyword' })
     hl(0, '@lsp.typemod.keyword.controlFlow', { fg = is_dark and c.d_pink_10 or c.l_purple_10, bg = 'NONE' })
-    hl(0, '@lsp.type.comment.c', { fg = is_dark and c.d_gray_60 or c.l_blue_130, bg = 'NONE' })
-    hl(0, '@lsp.type.comment.cpp', { fg = is_dark and c.d_gray_60 or c.l_blue_130, bg = 'NONE' })
+    hl(0, '@lsp.type.comment.c', {
+        fg = is_dark and c.d_green_30 or c.l_blue_130,
+        bg = 'NONE',
+        italic = opts.italic_comments,
+    })
+    hl(0, '@lsp.type.comment.cpp', {
+        fg = is_dark and c.d_green_30 or c.l_blue_130,
+        bg = 'NONE',
+        italic = opts.italic_comments,
+    })
     hl(0, '@event', { link = 'Identifier' })
     hl(0, '@interface', { link = 'Identifier' })
     hl(0, '@modifier', { link = 'Identifier' })
@@ -206,6 +239,10 @@ theme.set_highlights = function(opts)
     hl(0, 'markdownUrl', { fg = is_dark and c.d_gray_170 or c.l_gray_10, bg = 'NONE', underline = true })
     hl(0, 'markdownLinkText', { fg = is_dark and c.d_orange_10 or c.l_red_10 })
     hl(0, 'markdownEscape', { fg = is_dark and c.d_orange_10 or c.l_red_10 })
+    if is_dark then
+        hl(0, 'RenderMarkdownCode', { bg = c.d_black_40 })
+        hl(0, 'RenderMarkdownCodeInline', { bg = c.d_gray_10 })
+    end
     hl(0, 'RenderMarkdownH1', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bold = true })
     hl(0, 'RenderMarkdownH2', { fg = is_dark and c.d_orange_10 or c.l_red_40, bold = true })
     hl(0, 'RenderMarkdownH3', { fg = is_dark and c.d_yellow_30 or c.l_yellow_20, bold = true })
@@ -567,16 +604,21 @@ theme.set_highlights = function(opts)
     hl(0, 'DiagnosticError', { fg = is_dark and c.d_red_40 or c.l_red_50, bg = 'NONE' })
     hl(0, 'DiagnosticWarn', { fg = is_dark and c.d_yellow_30 or c.l_yellow_20, bg = 'NONE' })
     hl(0, 'DiagnosticInfo', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = 'NONE' })
-    hl(0, 'DiagnosticHint', { fg = is_dark and c.d_blue_60 or c.l_blue_30, bg = 'NONE' })
-    hl(0, 'DiagnosticUnnecessary', { fg = is_dark and c.d_blue_70 or c.l_blue_90, bg = 'NONE' })
+    hl(0, 'DiagnosticHint', { fg = is_dark and c.d_green_50 or c.l_blue_30, bg = 'NONE' })
+    hl(0, 'DiagnosticUnnecessary', { fg = is_dark and c.d_gray_120 or c.l_blue_90, bg = 'NONE' })
     hl(0, 'DiagnosticUnderlineError', { fg = 'NONE', bg = 'NONE', undercurl = true, sp = is_dark and c.d_red_40 or c.l_red_50 })
     hl(0, 'DiagnosticUnderlineWarn', { fg = 'NONE', bg = 'NONE', undercurl = true, sp = is_dark and c.d_yellow_30 or c.l_yellow_20 })
     hl(0, 'DiagnosticUnderlineInfo', { fg = 'NONE', bg = 'NONE', undercurl = true, sp = is_dark and c.d_blue_60 or c.l_blue_30 })
-    hl(0, 'DiagnosticUnderlineHint', { fg = 'NONE', bg = 'NONE', undercurl = true, sp = is_dark and c.d_blue_60 or c.l_blue_30 })
+    hl(0, 'DiagnosticUnderlineHint', { fg = 'NONE', bg = 'NONE', undercurl = true, sp = is_dark and c.d_green_50 or c.l_blue_30 })
     hl(0, 'LspReferenceText', { fg = 'NONE', bg = is_dark and c.d_gray_30 or c.l_blue_140 })
     hl(0, 'LspReferenceRead', { fg = 'NONE', bg = is_dark and c.d_gray_30 or c.l_blue_140 })
-    hl(0, 'LspReferenceWrite', { fg = 'NONE', bg = is_dark and c.d_gray_30 or c.l_blue_140 })
+    hl(0, 'LspReferenceWrite', { fg = 'NONE', bg = is_dark and c.d_gray_30 or c.l_blue_140, underline = is_dark })
     hl(0, 'LspInlayHint', { fg = is_dark and c.d_gray_100 or c.l_gray_40, bg = 'NONE', italic = opts.italic_inlayhints })
+    hl(0, 'LspSignatureActiveParameter', {
+        fg = is_dark and c.d_white_10 or c.l_white_30,
+        bg = is_dark and c.d_blue_20 or c.l_blue_40,
+        bold = true,
+    })
 
     -- Trouble
     hl(0, 'TroubleNormal', { link = 'Normal' })
@@ -731,6 +773,9 @@ theme.set_highlights = function(opts)
     hl(0, 'MiniStatuslineFileinfo', { bg = is_dark and c.d_gray_90 or c.l_white_10, fg = is_dark and c.d_gray_170 or c.l_gray_10 })
     hl(0, 'MiniStatuslineInactive', { bg = is_dark and c.d_black_40 or c.l_gray_80, fg = is_dark and c.d_gray_170 or c.l_gray_10 })
 
+    -- mini.indentscope
+    hl(0, 'MiniIndentscopeSymbol', { fg = is_dark and c.d_gray_110 or c.l_gray_60, bg = 'NONE' })
+
     -- mini.icons
     hl(0, 'MiniIconsAzure', { fg = is_dark and c.d_blue_60 or c.l_blue_30 })
     hl(0, 'MiniIconsBlue', { fg = is_dark and c.d_blue_90 or c.l_blue_110 })
@@ -759,7 +804,8 @@ theme.set_highlights = function(opts)
 
     -- Snacks nvim
     hl(0, 'SnacksPicker', { link = 'Normal' })
-    hl(0, 'SnacksPickerBorder', { link = 'Normal' })
+    hl(0, 'SnacksPickerBorder', { link = 'FloatBorder' })
+    hl(0, 'SnacksPickerTitle', { link = 'FloatTitle' })
     hl(0, 'SnacksPickerDir', { fg = 'NONE', bg = 'NONE', nocombine = true })
     hl(0, 'SnacksPickerDirectory', { fg = 'NONE', bg = 'NONE', nocombine = true })
     hl(0, 'SnacksIndent', { fg = is_dark and c.d_gray_40 or c.l_gray_100, bg = 'NONE', nocombine = true })

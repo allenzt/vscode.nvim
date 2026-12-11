@@ -17,7 +17,7 @@
 @constructor.python, fg=#4EC9B0
 @decorator, fg=#9CDCFE
 @define, fg=#C586C0
-@diff.delta, bg=#4B1818
+@diff.delta, bg=#202D39
 @diff.minus, bg=#6F1313
 @diff.plus, bg=#4B5632
 @error, fg=#F44747
@@ -38,8 +38,8 @@
 @keyword.repeat, fg=#C586C0
 @keyword.return, fg=#C586C0
 @label, fg=#9CDCFE
-@lsp.type.comment.c, fg=#51504F
-@lsp.type.comment.cpp, fg=#51504F
+@lsp.type.comment.c, fg=#6A9955
+@lsp.type.comment.cpp, fg=#6A9955
 @lsp.type.enumMember, fg=#4FC1FF
 @lsp.type.keyword, fg=#569CD6
 @lsp.type.macro, fg=#4FC1FF
@@ -64,6 +64,7 @@
 @markup.list.checked, bg=#1F1F1F, bold=true, fg=#D7BA7D
 @markup.list.unchecked, bg=#1F1F1F, bold=true, fg=#D7BA7D
 @markup.raw, fg=#D4D4D4
+@markup.raw.block, bg=#252526, fg=#D4D4D4
 @markup.raw.markdown, fg=#CE9178
 @markup.raw.markdown_inline, fg=#CE9178
 @markup.strikethrough, fg=#D4D4D4, strikethrough=true
@@ -118,7 +119,7 @@
 @variable.parameter, fg=#9CDCFE
 @variable.parameter.reference, fg=#9CDCFE
 BlinkCmpDoc, bg=#202020
-BlinkCmpDocBorder, bg=#202020
+BlinkCmpDocBorder, bg=#202020, fg=#636369
 BlinkCmpDocCursorLine, bg=#264F78
 BlinkCmpDocSeparator, bg=#202020
 BlinkCmpGhostText, fg=#707070
@@ -154,12 +155,12 @@ BlinkCmpLabelDescription, fg=#BBBBBB
 BlinkCmpLabelDetail, fg=#BBBBBB
 BlinkCmpLabelMatch, bold=true, fg=#18A2FE
 BlinkCmpMenu, bg=#202020, fg=#BBBBBB
-BlinkCmpMenuBorder, bg=#202020
+BlinkCmpMenuBorder, bg=#202020, fg=#636369
 BlinkCmpMenuSelection, bg=#04395E, fg=#BBBBBB
 BlinkCmpScrollBarGutter, bg=#343B41
 BlinkCmpScrollBarThumb, bg=#BBBBBB
 BlinkCmpSignatureHelp, bg=#202020
-BlinkCmpSignatureHelpActiveParameter, bg=#264F78
+BlinkCmpSignatureHelpActiveParameter, bg=#04395E, bold=true, fg=#FFFFFF
 BlinkCmpSignatureHelpBorder, bg=#202020
 BlinkCmpSource, fg=#BBBBBB
 Boolean, fg=#569CD6
@@ -242,10 +243,11 @@ Conceal, bg=#1F1F1F, fg=#D4D4D4
 Conditional, fg=#C586C0
 Constant, fg=#569CD6
 CopilotSuggestion, fg=#6A6A6A
+CurSearch, bg=#F28B25, bold=true, fg=#1F1F1F
 Cursor, bg=#AEAFAD, fg=#51504F
 CursorColumn, bg=#222222
 CursorLine, bg=#222222
-CursorLineNr, bg=#1F1F1F, fg=#BBBBBB
+CursorLineNr, bg=#1F1F1F, bold=true, fg=#FFFFFF
 DapUIBreakpointsCurrentLine, bold=true, fg=#4EC9B0
 DapUIBreakpointsDisabledLine, fg=#51504F
 DapUIBreakpointsInfo, fg=#4EC9B0
@@ -291,25 +293,30 @@ Debug, fg=#D4D4D4
 Define, fg=#C586C0
 Delimiter, fg=#D4D4D4
 DiagnosticError, fg=#F44747
-DiagnosticHint, fg=#569CD6
+DiagnosticHint, fg=#4EC9B0
 DiagnosticInfo, fg=#569CD6
 DiagnosticOk, fg=#4EC9B0
 DiagnosticUnderlineError, sp=#F44747, undercurl=true
-DiagnosticUnderlineHint, sp=#569CD6, undercurl=true
+DiagnosticUnderlineHint, sp=#4EC9B0, undercurl=true
 DiagnosticUnderlineInfo, sp=#569CD6, undercurl=true
 DiagnosticUnderlineWarn, sp=#DCDCAA, undercurl=true
-DiagnosticUnnecessary, fg=#729DB3
+DiagnosticUnnecessary, fg=#808080
 DiagnosticWarn, fg=#DCDCAA
 DiffAdd, bg=#4B5632
-DiffChange, bg=#4B1818
+DiffChange, bg=#202D39
 DiffDelete, bg=#6F1313
-DiffText, bg=#6F1313
+DiffText, bg=#264F78
 Directory, bg=#1F1F1F, fg=#569CD6
 EndOfBuffer, fg=#1F1F1F
 Error, bg=#1F1F1F, fg=#F44747, sp=#F44747, undercurl=true
 ErrorMsg, bg=#1F1F1F, fg=#F44747
 Exception, fg=#C586C0
+FlashCurrent, bg=#F28B25, bold=true, fg=#1F1F1F
+FlashLabel, bg=#4FC1FF, bold=true, fg=#1F1F1F
+FlashMatch, bg=#613315
 Float, fg=#B5CEA8
+FloatBorder, bg=#202020, fg=#636369
+FloatTitle, bg=#202020, bold=true, fg=#569CD6
 FocusedSymbol, bg=#084671, fg=#FFFFFF
 FoldColumn, bg=#1F1F1F, fg=#5A5A5A
 Folded, bg=#202D39
@@ -331,12 +338,12 @@ Ignore, fg=#D4D4D4
 IlluminatedWordRead, bg=#343B41
 IlluminatedWordText, bg=#343B41
 IlluminatedWordWrite, bg=#343B41
-IncSearch, bg=#515C6A
+IncSearch, bg=#F28B25, bold=true, fg=#1F1F1F
 Include, fg=#C586C0
 Keyword, fg=#C586C0
 LSPSagaDiagnosticTruncateLine, fg=#5A5A5A
 Label, fg=#C586C0
-LineNr, bg=#1F1F1F, fg=#5A5A5A
+LineNr, bg=#1F1F1F, fg=#858585
 LspFloatWinBorder, fg=#5A5A5A
 LspFloatWinNormal, fg=#D4D4D4
 LspInfoBorder, fg=#5A5A5A
@@ -344,7 +351,7 @@ LspInlayHint, fg=#6A6A6A
 LspLinesDiagBorder, fg=#5A5A5A
 LspReferenceRead, bg=#343B41
 LspReferenceText, bg=#343B41
-LspReferenceWrite, bg=#343B41
+LspReferenceWrite, bg=#343B41, underline=true
 LspSagaBorderTitle, fg=#51504F
 LspSagaCodeActionBorder, fg=#5A5A5A
 LspSagaDefPreviewBorder, fg=#5A5A5A
@@ -355,6 +362,7 @@ LspSagaLspFinderBorder, fg=#5A5A5A
 LspSagaRenameBorder, fg=#5A5A5A
 LspSagaShTruncateLine, fg=#5A5A5A
 LspSagaSignatureHelpBorder, fg=#5A5A5A
+LspSignatureActiveParameter, bg=#04395E, bold=true, fg=#FFFFFF
 Macro, fg=#C586C0
 MatchParen, bg=#51504F
 MiniIconsAzure, fg=#569CD6
@@ -366,6 +374,7 @@ MiniIconsOrange, fg=#F44747
 MiniIconsPurple, fg=#C586C0
 MiniIconsRed, fg=#F44747
 MiniIconsYellow, fg=#FFD602
+MiniIndentscopeSymbol, fg=#707070
 MiniStatuslineDevinfo, bg=#636369
 MiniStatuslineFileinfo, bg=#636369
 MiniStatuslineFilename, bg=#373737, fg=#D4D4D4
@@ -459,6 +468,8 @@ RainbowDelimiterOrange, fg=#CE9178
 RainbowDelimiterRed, fg=#C586C0
 RainbowDelimiterViolet, fg=#646695
 RainbowDelimiterYellow, fg=#D7BA7D
+RenderMarkdownCode, bg=#252526
+RenderMarkdownCodeInline, bg=#2D2D2D
 RenderMarkdownH1, bold=true, fg=#569CD6
 RenderMarkdownH1Bg, bg=#343B41, bold=true
 RenderMarkdownH2, bold=true, fg=#CE9178
@@ -477,11 +488,12 @@ SignColumn, bg=#1F1F1F
 SnacksIndent, fg=#404040, nocombine=true
 SnacksIndentScope, fg=#707070, nocombine=true
 SnacksPicker, bg=#1F1F1F, fg=#D4D4D4
-SnacksPickerBorder, bg=#1F1F1F, fg=#D4D4D4
+SnacksPickerBorder, bg=#202020, fg=#636369
 SnacksPickerDir, nocombine=true
 SnacksPickerDirectory, nocombine=true
 SnacksPickerListCursorLine, bg=#04395E, fg=#BBBBBB
 SnacksPickerPreviewCursorLine, nocombine=true
+SnacksPickerTitle, bg=#202020, bold=true, fg=#569CD6
 Special, fg=#D7BA7D
 SpecialChar, fg=#D4D4D4
 SpecialComment, fg=#6A9955
@@ -580,7 +592,7 @@ cssValueNumber, fg=#CE9178
 cssVendor, fg=#CE9178
 debugPC, bg=#4C4C19
 diffAdded, bg=#4B5632
-diffChanged, bg=#4B1818
+diffChanged, bg=#202D39
 diffRemoved, bg=#6F1313
 gitcommitBlank, fg=#C586C0
 gitcommitBranch, fg=#C586C0

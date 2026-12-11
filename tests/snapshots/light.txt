@@ -64,6 +64,7 @@
 @markup.list.checked, bg=#FFFFFF, bold=true, fg=#800000
 @markup.list.unchecked, bg=#FFFFFF, bold=true, fg=#800000
 @markup.raw, fg=#343434
+@markup.raw.block, fg=#343434
 @markup.raw.markdown, fg=#C72E0F
 @markup.raw.markdown_inline, fg=#C72E0F
 @markup.strikethrough, fg=#343434, strikethrough=true
@@ -118,7 +119,7 @@
 @variable.parameter, fg=#001080
 @variable.parameter.reference, fg=#001080
 BlinkCmpDoc, bg=#F8F8F8
-BlinkCmpDocBorder, bg=#F8F8F8
+BlinkCmpDocBorder, bg=#F8F8F8, fg=#929292
 BlinkCmpDocCursorLine, bg=#ADD6FF
 BlinkCmpDocSeparator, bg=#F8F8F8
 BlinkCmpGhostText, fg=#929292
@@ -154,12 +155,12 @@ BlinkCmpLabelDescription, fg=#000000
 BlinkCmpLabelDetail, fg=#000000
 BlinkCmpLabelMatch, bold=true, fg=#007ACC
 BlinkCmpMenu, bg=#F8F8F8
-BlinkCmpMenuBorder, bg=#F8F8F8
+BlinkCmpMenuBorder, bg=#F8F8F8, fg=#929292
 BlinkCmpMenuSelection, bg=#E8E8E8
 BlinkCmpScrollBarGutter, bg=#767676
 BlinkCmpScrollBarThumb, bg=#000000
 BlinkCmpSignatureHelp, bg=#F8F8F8
-BlinkCmpSignatureHelpActiveParameter, bg=#ADD6FF
+BlinkCmpSignatureHelpActiveParameter, bg=#285EBA, bold=true, fg=#FFFFFF
 BlinkCmpSignatureHelpBorder, bg=#F8F8F8
 BlinkCmpSource, fg=#000000
 Boolean, fg=#0000FF
@@ -242,6 +243,7 @@ Conceal, bg=#FFFFFF, fg=#343434
 Conditional, fg=#AF00DB
 Constant, fg=#0000FF
 CopilotSuggestion, fg=#868686
+CurSearch, bg=#A8AC94
 Cursor, bg=#767676, fg=#6F6F6F
 CursorColumn, bg=#E5E5E5
 CursorLine, bg=#E5E5E5
@@ -309,7 +311,12 @@ EndOfBuffer, fg=#FFFFFF
 Error, bg=#FFFFFF, fg=#FF0000, sp=#FF0000, undercurl=true
 ErrorMsg, bg=#FFFFFF, fg=#FF0000
 Exception, fg=#AF00DB
+FlashCurrent, bg=#A8AC94
+FlashLabel, bg=#18A2FE, bold=true, fg=#000000
+FlashMatch, bg=#F8C9AB
 Float, fg=#098658
+FloatBorder, bg=#F8F8F8, fg=#929292
+FloatTitle, bg=#F8F8F8, bold=true, fg=#0000FF
 FocusedSymbol, bg=#AF00DB, fg=#FFFFFF
 FoldColumn, bg=#FFFFFF, fg=#098658
 Folded, bg=#E6F3FF
@@ -355,6 +362,7 @@ LspSagaLspFinderBorder, fg=#CECECE
 LspSagaRenameBorder, fg=#CECECE
 LspSagaShTruncateLine, fg=#CECECE
 LspSagaSignatureHelpBorder, fg=#CECECE
+LspSignatureActiveParameter, bg=#285EBA, bold=true, fg=#FFFFFF
 Macro, fg=#AF00DB
 MatchParen, bg=#B2DFDB
 MiniIconsAzure, fg=#0000FF
@@ -366,6 +374,7 @@ MiniIconsOrange, fg=#FF0000
 MiniIconsPurple, fg=#AF00DB
 MiniIconsRed, fg=#FF0000
 MiniIconsYellow, fg=#B8860B
+MiniIndentscopeSymbol, fg=#929292
 MiniStatuslineDevinfo, bg=#C4C4C4
 MiniStatuslineFileinfo, bg=#C4C4C4
 MiniStatuslineFilename, bg=#E5E5E5, fg=#343434
@@ -477,11 +486,12 @@ SignColumn, bg=#FFFFFF
 SnacksIndent, fg=#D2D2D2, nocombine=true
 SnacksIndentScope, fg=#929292, nocombine=true
 SnacksPicker, bg=#FFFFFF, fg=#343434
-SnacksPickerBorder, bg=#FFFFFF, fg=#343434
+SnacksPickerBorder, bg=#F8F8F8, fg=#929292
 SnacksPickerDir, nocombine=true
 SnacksPickerDirectory, nocombine=true
 SnacksPickerListCursorLine, bg=#E8E8E8
 SnacksPickerPreviewCursorLine, nocombine=true
+SnacksPickerTitle, bg=#F8F8F8, bold=true, fg=#0000FF
 Special, fg=#800000
 SpecialChar, fg=#343434
 SpecialComment, fg=#008000
