@@ -364,7 +364,7 @@ LspSagaShTruncateLine, fg=#5A5A5A
 LspSagaSignatureHelpBorder, fg=#5A5A5A
 LspSignatureActiveParameter, bg=#04395E, bold=true, fg=#FFFFFF
 Macro, fg=#C586C0
-MatchParen, bg=#51504F
+MatchParen, bg=#04395E, bold=true
 MiniIconsAzure, fg=#569CD6
 MiniIconsBlue, fg=#18A2FE
 MiniIconsCyan, fg=#4EC9B0
@@ -460,7 +460,7 @@ PmenuSel, bg=#04395E, fg=#BBBBBB
 PmenuThumb, bg=#BBBBBB
 PreProc, fg=#C586C0
 Question, bg=#1F1F1F, fg=#569CD6
-QuickFixLine, bold=true
+QuickFixLine, bg=#04395E, fg=#BBBBBB
 RainbowDelimiterBlue, fg=#18A2FE
 RainbowDelimiterCyan, fg=#4EC9B0
 RainbowDelimiterGreen, fg=#6A9955

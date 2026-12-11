@@ -460,7 +460,7 @@ PmenuSel, bg=#E8E8E8
 PmenuThumb, bg=#000000
 PreProc, fg=#AF00DB
 Question, bg=#FFFFFF, fg=#0000FF
-QuickFixLine, bold=true
+QuickFixLine, bg=#E8E8E8
 RainbowDelimiterBlue, fg=#18A2FE
 RainbowDelimiterCyan, fg=#16825D
 RainbowDelimiterGreen, fg=#008000
